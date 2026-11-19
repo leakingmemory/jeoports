@@ -13,6 +13,13 @@
 			"--with-ca-bundle=/etc/ssl/ca-bundle.crt"
 		]
 	},
+	"sysroot": {
+		"configure": {
+			"parameters": [
+				"--without-libpsl"
+			]
+		}
+	},
 	"nosysroot": {
 		"env": {
 			"LIBS": " -lnghttp2 "
