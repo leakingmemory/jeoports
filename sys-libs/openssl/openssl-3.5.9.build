@@ -1,0 +1,31 @@
+{
+	"distfiles": {
+		"openssl-3.5.9.tar.gz": {
+			"src": [
+				"https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz"
+			]
+		}
+	},
+	"builddir": "openssl-3.5.9",
+	"bdep": [
+		"dev-util/perl",
+		"dev-util/llvm+clang",
+		"app-shells/bash",
+		"sys-utils/coreutils",
+		"sys-apps/clang-proxy"
+	],
+	"rdep": [
+		"sys-libs/musl"
+	],
+	"configure": {
+		"parameters": [
+			"--openssldir=/etc/ssl"
+		]
+	},
+	"nosysroot": {
+		"env": {
+			"CC": "sys-clang",
+			"CXX": "sys-clang++"
+		}
+	}
+}

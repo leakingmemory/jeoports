@@ -1,0 +1,17 @@
+{
+	"distfiles": {
+		"zlib-1.4.tar.gz": {
+			"src": [
+				"https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+			]
+		}
+	},
+	"builddir": "zlib-1.4",
+	"chownSrc": [
+		"zconf.h",
+		"Makefile"
+	],
+	"rdep": [
+		"sys-libs/musl"
+	]
+}
