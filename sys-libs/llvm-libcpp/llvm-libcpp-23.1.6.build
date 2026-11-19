@@ -29,7 +29,14 @@
 		"clang-only-platform-remove-atomic-23.patch"
 	],
 	"sysroot": {
-		"ldflags": "-nostdlib"
+		"ldflags": "-nostartfiles -nolibc --rtlib=compiler-rt",
+		"configure": {
+			"parameters": [
+				"-DLIBUNWIND_ADDITIONAL_LIBRARIES=c",
+				"-DLIBCXXABI_ADDITIONAL_LIBRARIES=c",
+				"-DLIBCXX_ADDITIONAL_LIBRARIES=c"
+			]
+		}
 	},
 	"bdep": [
 		"dev-util/python"
