@@ -1,0 +1,37 @@
+{
+	"distfiles": {
+		"glib-2.90.1.tar.xz": {
+			"src": [
+				"https://download.gnome.org/sources/glib/2.90/glib-2.90.1.tar.xz"
+			]
+		}
+	},
+	"extract": {
+		"after": [
+			["chown", "{USER}:{GROUP}", "glib-2.90.1"],
+			["chown", "{USER}:{GROUP}", "glib-2.90.1/subprojects"]
+		]
+	},
+	"configure": {
+		"before": [
+		]
+	},
+	"builddir": "glib-2.90.1",
+	"tooling": "meson",
+	"bdep": [
+		"dev-util/ninja"
+	],
+	"rdep": [
+		"sys-libs/libpcre2",
+		"sys-libs/musl"
+	],
+	"nosysroot": {
+		"env": {
+			"CC": "sys-clang",
+			"CXX": "sys-clang++"
+		}
+	},
+	"patches": [
+		"gthread-posix.patch"
+	]
+}

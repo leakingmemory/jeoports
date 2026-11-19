@@ -1,0 +1,17 @@
+{
+	"distfiles": {
+		"tar-1.35.tar.xz": {
+			"src": [
+				"https://ftpmirror.gnu.org/tar/tar-1.35.tar.xz",
+				"https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz"
+			]
+		}
+	},
+	"builddir": "tar-1.35",
+	"rdep": [
+		"sys-libs/musl",
+		"sys-apps/bzip2",
+		"sys-apps/gzip",
+		"sys-apps/xz"
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"distfiles": {
+		"gawk-5.4.2.tar.xz": {
+			"src": [
+				"https://ftpmirror.gnu.org/gawk/gawk-5.4.2.tar.xz",
+				"https://ftp.gnu.org/gnu/gawk/gawk-5.4.2.tar.xz"
+			]
+		}
+	},
+	"builddir": "gawk-5.4.2",
+	"rdep": [
+		"sys-libs/musl"
+	]
+}

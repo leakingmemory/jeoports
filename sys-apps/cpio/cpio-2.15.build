@@ -1,0 +1,18 @@
+{
+	"distfiles": {
+		"cpio-2.15.tar.gz": {
+			"src": [
+				"https://ftpmirror.gnu.org/cpio/cpio-2.15.tar.gz",
+				"https://ftp.gnu.org/gnu/cpio/cpio-2.15.tar.gz"
+			]
+		}
+	},
+	"builddir": "cpio-2.15",
+	"chownSrc": [
+		"config.h.in",
+		"doc/stamp-vti"
+	],
+	"rdep": [
+		"sys-libs/musl"
+	]
+}

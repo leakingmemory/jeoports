@@ -1,0 +1,14 @@
+{
+	"distfiles": {
+		"patch-2.8.1.tar.xz": {
+			"src": [
+				"https://ftpmirror.gnu.org/patch/patch-2.8.1.tar.xz",
+				"https://ftp.gnu.org/gnu/patch/patch-2.8.1.tar.xz"
+			]
+		}
+	},
+	"builddir": "patch-2.8.1",
+	"rdep": [
+		"sys-libs/musl"
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"distfiles": {
+		"coreutils-9.12.tar.xz": {
+			"src": [
+				"https://ftpmirror.gnu.org/coreutils/coreutils-9.12.tar.xz",
+				"https://ftp.gnu.org/gnu/coreutils/coreutils-9.12.tar.xz"
+			]
+		}
+	},
+	"builddir": "coreutils-9.12",
+	"rdep": [
+		"sys-libs/musl"
+	]
+}

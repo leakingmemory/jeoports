@@ -1,0 +1,15 @@
+{
+	"distfiles": {
+		"grep-3.12.tar.xz": {
+			"src": [
+				"https://ftpmirror.gnu.org/grep/grep-3.12.tar.xz",
+				"https://ftp.gnu.org/gnu/grep/grep-3.12.tar.xz"
+			]
+		}
+	},
+	"builddir": "grep-3.12",
+	"rdep": [
+		"sys-libs/musl",
+		"sys-libs/libpcre2"
+	]
+}

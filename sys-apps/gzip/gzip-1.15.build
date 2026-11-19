@@ -1,0 +1,14 @@
+{
+	"distfiles": {
+		"gzip-1.15.tar.xz": {
+			"src": [
+				"https://ftpmirror.gnu.org/gzip/gzip-1.15.tar.xz",
+				"https://ftp.gnu.org/gnu/gzip/gzip-1.15.tar.xz"
+			]
+		}
+	},
+	"builddir": "gzip-1.15",
+	"rdep": [
+		"sys-libs/musl"
+	]
+}

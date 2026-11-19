@@ -1,0 +1,17 @@
+{
+	"distfiles": {
+		"gettext-1.0.tar.gz": {
+			"src": [
+				"https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.gz",
+				"https://ftp.gnu.org/pub/gnu/gettext/gettext-1.0.tar.gz"
+			]
+		}
+	},
+	"builddir": "gettext-1.0",
+	"rdep": [
+		"sys-libs/libxml2",
+		"sys-libs/zlib",
+		"sys-apps/xz",
+		"sys-libs/musl"
+	]
+}
