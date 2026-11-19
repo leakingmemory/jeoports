@@ -11,7 +11,7 @@
 		"dev-util/perl",
 		"dev-util/llvm+clang",
 		"app-shells/bash",
-		"sys-utils/coreutils",
+		"sys-apps/coreutils",
 		"sys-apps/clang-proxy"
 	],
 	"rdep": [
