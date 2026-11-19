@@ -1,0 +1,17 @@
+{
+	"distfiles": {
+		"mpc-1.3.1.tar.gz": {
+			"src": [
+				"https://ftp.gnu.org/gnu/mpc/mpc-1.3.1.tar.gz"
+			]
+		}
+	},
+	"sysroot": {
+		"configure": {
+			"parameters": [
+				"--with-sysroot={SYSROOT}"
+			]
+		}
+	},
+	"builddir": "mpc-1.3.1"
+}

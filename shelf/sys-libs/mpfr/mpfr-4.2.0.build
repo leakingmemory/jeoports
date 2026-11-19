@@ -1,0 +1,10 @@
+{
+	"distfiles": {
+		"mpfr-4.2.0.tar.xz": {
+			"src": [
+				"https://www.mpfr.org/mpfr-current/mpfr-4.2.0.tar.xz"
+			]
+		}
+	},
+	"builddir": "mpfr-4.2.0"
+}

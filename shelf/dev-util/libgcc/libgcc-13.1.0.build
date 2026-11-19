@@ -1,0 +1,12 @@
+{
+	"distfiles": {
+		"gcc-13.1.0.tar.xz": {
+			"src": [
+				"https://ftp.mpi-inf.mpg.de/mirrors/gnu/mirror/gcc.gnu.org/pub/gcc/releases/gcc-13.1.0/gcc-13.1.0.tar.xz"
+			]
+		}
+	},
+	"builddir": "gcc-13.1.0",
+	"buildTargets": ["bootstrap", "all-target-libgcc"],
+	"installTargets": ["install-target-libgcc"]
+}

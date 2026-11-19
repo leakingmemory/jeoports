@@ -1,0 +1,15 @@
+{
+	"distfiles": {
+		"gcc-13.1.0.tar.xz": {
+			"src": [
+				"https://ftp.mpi-inf.mpg.de/mirrors/gnu/mirror/gcc.gnu.org/pub/gcc/releases/gcc-13.1.0/gcc-13.1.0.tar.xz"
+			]
+		}
+	},
+	"configure": {
+		"parameters": [
+			"--without-headers"
+		]
+	},
+	"builddir": "gcc-13.1.0"
+}

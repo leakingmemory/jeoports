@@ -1,0 +1,23 @@
+{
+	"distfiles": {
+		"bzip2-1.0.8.tar.gz": {
+			"src": [
+				"https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz"
+			]
+		}
+	},
+	"builddir": "bzip2-1.0.8",
+	"configure": {
+		"skip": true
+	},
+	"buildTargets": [
+		"CC=clang",
+		"AR=llvm-ar",
+		"RANLIB=llvm-ranlib",
+		"CFLAGS=-Wall -Winline -O2 {CFLAGS}"
+	],
+	"installTargets": [
+		"install",
+		"PREFIX={WORKDIR}/install/usr"
+	]
+}

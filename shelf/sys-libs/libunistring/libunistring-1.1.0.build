@@ -1,0 +1,17 @@
+{
+	"distfiles": {
+		"libunistring-1.1.tar.gz": {
+			"src": [
+				"https://ftp.gnu.org/gnu/libunistring/libunistring-1.1.tar.gz"
+			]
+		}
+	},
+	"sysroot": {
+		"configure": {
+			"parameters": [
+				"--with-sysroot={SYSROOT}"
+			]
+		}
+	},
+	"builddir": "libunistring-1.1"
+}

@@ -1,0 +1,15 @@
+{
+	"distfiles": {
+		"gmp-6.2.1.tar.lz": {
+			"src": [
+				"https://gmplib.org/download/gmp/gmp-6.2.1.tar.lz"
+			]
+		}
+	},
+	"install": {
+		"after": [
+			["rm", "usr/lib/libgmp.la"]
+		]
+	},
+	"builddir": "gmp-6.2.1"
+}

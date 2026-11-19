@@ -8,6 +8,7 @@
 	},
 	"builddir": "llvm-project-16.0.0.src",
 	"tooling": "cmake",
+	"requiresClang": true,
 	"configure": {
 		"defaultParameters": false,
 		"parameters": [
@@ -18,7 +19,9 @@
 			"-DCMAKE_BUILD_TYPE=Release",
 			"-DLLVM_TARGETS_TO_BUILD=X86",
 			"-DLLVM_BUILD_LLVM_DYLIB=On",
-			"-DBUILD_SHARED_LIBS=On"
+			"-DBUILD_SHARED_LIBS=On",
+			"-DLLVM_EXTERNAL_LIT=Off",
+			"-DCLANG_BUILT_STANDALONE=On"
 		]
 	},
 	"static": {
@@ -47,11 +50,18 @@
                                 "-DLLVM_INCLUDE_TESTS=OFF",
                                 "-DLLVM_TOOL_REMARKS_SHLIB_BUILD=OFF",
                                 "-DBUILD_SHARED_LIBS=OFF",
-				"-DLLVM_ENABLE_PROJECTS=clang",
+				"-DLLVM_ENABLE_PROJECTS=clang;clang-tools-extra;lld",
 				"-DCMAKE_EXE_LINKER_FLAGS=-static",
 				"-DLLVM_BUILD_LLVM_DYLIB=OFF"
                         ]
                 }
-        }
-
+        },
+	"sysroot": {
+		"configure": {
+			"parameters": [
+			]
+		},
+		"cmake": "{SYSROOT}/usr/bin/cmake",
+		"ldflags": " -Wl,-nostdlib -nostdlib -Wl,-lc++ -Wl,-lc -Wl,-lrt -Wl,-lunwind --rtlib=compiler-rt -fuse-ld=lld -Wl,{SYSROOT}/lib/crti.o -Wl,{SYSROOT}/lib/crt1.o -Wl,{SYSROOT}/lib/crtn.o "
+	}
 }
