@@ -6,7 +6,7 @@
 	"libcpp": "sys-libs/llvm-libcpp/23.1.6",
 	"static": [
 		"dev-util/musl-root/0.0.1",
-		"sys-libs/linux-headers/0.0.1",
+		"sys-libs/linux-headers/0.0.3",
 		"app-shells/bash/5.3",
 		"sys-libs/nlohmann-json/3.12.0"
 	],
@@ -19,7 +19,7 @@
 		"sys-libs/libidn2/2.3.4",
 		"sys-libs/curl/8.23.0",
 		"sys-libs/zlib/1.4",
-		"dev-util/cmake/3.26.2",
+		"dev-util/cmake/4.5.1",
 		"sys-apps/buildmanager/0.1.3",
 		"sys-libs/zstd/1.5.7",
 		"sys-apps/xz/5.8.4",
@@ -51,7 +51,7 @@
 		"sys-libs/curl/8.23.0",
 		"sys-libs/zlib/1.4",
 		"sys-libs/ncurses/6.4",
-		"dev-util/cmake/3.26.2",
+		"dev-util/cmake/4.5.1",
 		"sys-apps/buildmanager/0.1.3",
 		"sys-libs/zstd/1.5.7",
 		"sys-apps/xz/5.8.4",

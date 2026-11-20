@@ -1,0 +1,31 @@
+{
+	"distfiles": {
+		"cmake-4.5.1.tar.gz": {
+			"src": [
+				"https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1.tar.gz"
+			]
+		}
+	},
+	"cxxflags": " -Wno-unused-command-line-argument ",
+	"builddir": "cmake-4.5.1",
+	"requiresClang": true,
+	"configure": {
+		"parameters": [
+			"--system-curl"
+		]
+	},
+	"sysroot": {
+		"ldflags": " -Wl,-nostdlib -nostdlib -Wl,-lc++ -Wl,-lc -Wl,-lrt -Wl,-lunwind --rtlib=compiler-rt -fuse-ld=lld -Wl,{SYSROOT}/lib/crti.o -Wl,{SYSROOT}/lib/crt1.o -Wl,{SYSROOT}/lib/crtn.o "
+	},
+	"chownSrc": [
+		"Tests/.NoDartCoverage",
+		"Tests/FindPackageModeMakefileTest/main.cpp",
+		"Tests/CTestTestStopTime/GetDate.cmake"
+	],
+	"bdep": [
+		"sys-libs/linux-headers"
+	],
+	"rdep": [
+		"sys-libs/ncurses"
+	]
+}
