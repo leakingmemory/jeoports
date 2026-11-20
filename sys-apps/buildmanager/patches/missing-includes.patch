@@ -1,0 +1,271 @@
+diff --git a/App.cpp b/App.cpp
+index 615261a..88a44d0 100644
+--- a/App.cpp
++++ b/App.cpp
+@@ -5,6 +5,7 @@
+ #include "App.h"
+ #include "Ports.h"
+ #include <iostream>
++#include <exception>
+ 
+ const char *portdir = "/var/ports";
+ 
+diff --git a/Build.cpp b/Build.cpp
+index 9f1393d..93421f6 100644
+--- a/Build.cpp
++++ b/Build.cpp
+@@ -23,6 +23,9 @@
+ extern "C" {
+ #include <unistd.h>
+ }
++#include <algorithm>
++#include <exception>
++#include <tuple>
+ 
+ Build GetBuild(Ports &ports, const std::string &buildName, const std::vector<std::string> &flags) {
+     std::string groupName{};
+diff --git a/Build.h b/Build.h
+index 310f309..eea7b4f 100644
+--- a/Build.h
++++ b/Build.h
+@@ -8,6 +8,7 @@
+ #include <filesystem>
+ #include <map>
+ #include "Distfile.h"
++#include <memory>
+ 
+ using path = std::filesystem::path;
+ 
+diff --git a/Chroot.cpp b/Chroot.cpp
+index cac3340..59b3095 100644
+--- a/Chroot.cpp
++++ b/Chroot.cpp
+@@ -9,6 +9,7 @@
+ extern "C" {
+ #include <unistd.h>
+ }
++#include <exception>
+ 
+ class MountCheckException : public std::exception {
+ private:
+diff --git a/CurlEasy.cpp b/CurlEasy.cpp
+index 78cdca6..c812529 100644
+--- a/CurlEasy.cpp
++++ b/CurlEasy.cpp
+@@ -8,6 +8,7 @@ extern "C" {
+ }
+ #include <algorithm>
+ #include <iostream>
++#include <utility>
+ 
+ static size_t ce_writefunc(char *ptr, size_t size, size_t nmemb, void *userdata) {
+     auto ce = (CurlEasyCallbacks *) userdata;
+diff --git a/Db.cpp b/Db.cpp
+index 7c8d41f..0e2e696 100644
+--- a/Db.cpp
++++ b/Db.cpp
+@@ -6,6 +6,8 @@
+ #include "Installed.h"
+ #include <fstream>
+ #include <sstream>
++#include <exception>
++#include <memory>
+ 
+ class DbException : public std::exception {
+     const char *error;
+diff --git a/Db.h b/Db.h
+index 3477c17..1c9eda6 100644
+--- a/Db.h
++++ b/Db.h
+@@ -8,6 +8,7 @@
+ #include <string>
+ #include <vector>
+ #include <filesystem>
++#include <exception>
+ 
+ class DbGroup;
+ class DbPort;
+diff --git a/Distfile.cpp b/Distfile.cpp
+index 691618b..973ed20 100644
+--- a/Distfile.cpp
++++ b/Distfile.cpp
+@@ -12,6 +12,7 @@
+ extern "C" {
+ #include <unistd.h>
+ }
++#include <exception>
+ 
+ using path = std::filesystem::path;
+ 
+diff --git a/Exec.cpp b/Exec.cpp
+index d98f23d..acd4d85 100644
+--- a/Exec.cpp
++++ b/Exec.cpp
+@@ -6,6 +6,8 @@
+ extern "C" {
+ #include <unistd.h>
+ }
++#include <exception>
++#include <string>
+ 
+ class ExecException : public std::exception {
+ private:
+diff --git a/Exec.h b/Exec.h
+index 4b712ba..689744a 100644
+--- a/Exec.h
++++ b/Exec.h
+@@ -8,6 +8,7 @@
+ #include <filesystem>
+ #include <vector>
+ #include <map>
++#include <string>
+ 
+ class Exec {
+ private:
+diff --git a/Fork.cpp b/Fork.cpp
+index d1fe3a8..1fa128d 100644
+--- a/Fork.cpp
++++ b/Fork.cpp
+@@ -8,6 +8,8 @@ extern "C" {
+ #include <sys/wait.h>
+ }
+ #include <iostream>
++#include <exception>
++#include <utility>
+ 
+ class ForkException : public std::exception {
+ private:
+diff --git a/Installed.cpp b/Installed.cpp
+index a1379b7..844f702 100644
+--- a/Installed.cpp
++++ b/Installed.cpp
+@@ -10,6 +10,7 @@
+ extern "C" {
+ #include <unistd.h>
+ }
++#include <exception>
+ 
+ class InstalledException : public std::exception {
+ private:
+diff --git a/Mount.cpp b/Mount.cpp
+index 0aff382..4e68594 100644
+--- a/Mount.cpp
++++ b/Mount.cpp
+@@ -4,6 +4,7 @@
+ 
+ #include "Mount.h"
+ #include <iostream>
++#include <exception>
+ 
+ class MountException : public std::exception {
+ private:
+diff --git a/PortGroup.h b/PortGroup.h
+index 302e3d4..e59d269 100644
+--- a/PortGroup.h
++++ b/PortGroup.h
+@@ -8,6 +8,8 @@
+ #include <filesystem>
+ #include <vector>
+ #include <functional>
++#include <memory>
++#include <string>
+ 
+ using path = std::filesystem::path;
+ 
+diff --git a/Ports.cpp b/Ports.cpp
+index 14ee88a..1edc0bb 100644
+--- a/Ports.cpp
++++ b/Ports.cpp
+@@ -4,6 +4,7 @@
+ 
+ #include "Ports.h"
+ #include "PortGroup.h"
++#include <string>
+ 
+ Ports::Ports(const char *root) : root(root) {
+ }
+diff --git a/Ports.h b/Ports.h
+index b4a1c8e..623b455 100644
+--- a/Ports.h
++++ b/Ports.h
+@@ -8,6 +8,7 @@
+ #include <filesystem>
+ #include <vector>
+ #include <memory>
++#include <string>
+ 
+ using path = std::filesystem::path;
+ 
+diff --git a/Shell.cpp b/Shell.cpp
+index bb19e8e..e89208d 100644
+--- a/Shell.cpp
++++ b/Shell.cpp
+@@ -3,6 +3,7 @@
+ //
+ 
+ #include "Shell.h"
++#include <string>
+ 
+ Shell::Shell() : execsh("sh") {
+ }
+diff --git a/Shell.h b/Shell.h
+index cda21b3..e2b8f47 100644
+--- a/Shell.h
++++ b/Shell.h
+@@ -6,6 +6,7 @@
+ #define BM_SHELL_H
+ 
+ #include "Exec.h"
++#include <string>
+ 
+ class Shell {
+ private:
+diff --git a/Sysconfig.cpp b/Sysconfig.cpp
+index e328851..f6983dd 100644
+--- a/Sysconfig.cpp
++++ b/Sysconfig.cpp
+@@ -14,6 +14,7 @@ extern "C" {
+ #include <sys/stat.h>
+ #include <unistd.h>
+ }
++#include <exception>
+ 
+ using path = std::filesystem::path;
+ 
+diff --git a/Unpack.cpp b/Unpack.cpp
+index 3874c28..f1101fa 100644
+--- a/Unpack.cpp
++++ b/Unpack.cpp
+@@ -11,6 +11,7 @@
+ extern "C" {
+ #include <unistd.h>
+ }
++#include <exception>
+ 
+ class UnpackException : public std::exception {
+ private:
+diff --git a/Unpack.h b/Unpack.h
+index 30e42c1..67de9a1 100644
+--- a/Unpack.h
++++ b/Unpack.h
+@@ -7,6 +7,7 @@
+ 
+ #include "Fork.h"
+ #include <fstream>
++#include <vector>
+ 
+ class Installed;
+ 
+diff --git a/jpkg.cpp b/jpkg.cpp
+index ab1410c..6183e67 100644
+--- a/jpkg.cpp
++++ b/jpkg.cpp
+@@ -21,6 +21,8 @@ extern "C" {
+ #include <unistd.h>
+ #include <sys/stat.h>
+ }
++#include <exception>
++#include <tuple>
+ 
+ const char *rootdir = "/";
+ 
