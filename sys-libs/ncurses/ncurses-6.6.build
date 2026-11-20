@@ -1,12 +1,13 @@
 {
 	"distfiles": {
-		"ncurses-6.4.tar.gz" : {
+		"ncurses-6.6.tar.gz" : {
 			"src": [
-				"https://ftp.gnu.org/gnu/ncurses/ncurses-6.4.tar.gz"
+				"https://ftp.gnu.org/gnu/ncurses/ncurses-6.6.tar.gz",
+				"https://invisible-island.net/archives/ncurses/ncurses-6.6.tar.gz"
 			]
 		}
 	},
-	"builddir": "ncurses-6.4",
+	"builddir": "ncurses-6.6",
 	"prefix": "/",
 	"configure": {
 		"parameters": [
