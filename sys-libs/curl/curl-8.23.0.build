@@ -7,6 +7,9 @@
 		}
 	},
 	"builddir": "curl-8.23.0",
+	"chownSrc": [
+		"src/tool_hugehelp.c"
+	],
 	"configure": {
 		"parameters": [
 			"--with-openssl",
@@ -16,6 +19,7 @@
 	"sysroot": {
 		"configure": {
 			"parameters": [
+				"--with-sysroot={SYSROOT}",
 				"--without-libpsl"
 			]
 		}
