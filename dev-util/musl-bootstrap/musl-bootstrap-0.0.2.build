@@ -6,7 +6,7 @@
 	"libcpp": "sys-libs/llvm-libcpp/23.1.6",
 	"static": [
 		"dev-util/musl-root/0.0.1",
-		"sys-libs/linux-headers/0.0.3",
+		"sys-libs/linux-headers/0.0.4",
 		"app-shells/bash/5.3",
 		"sys-libs/nlohmann-json/3.12.0"
 	],
