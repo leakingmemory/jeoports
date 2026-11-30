@@ -1,0 +1,14 @@
+{
+	"distfiles": {
+		"libidn2-2.3.8.tar.gz": {
+			"src": [
+				"https://ftp.gnu.org/gnu/libidn/libidn2-2.3.8.tar.gz",
+				"https://ftpmirror.gnu.org/gnu/libidn/libidn2-2.3.8.tar.gz"
+			]
+		}
+	},
+	"builddir": "libidn2-2.3.8",
+	"rdep": [
+		"sys-libs/musl"
+	]
+}
