@@ -16,6 +16,7 @@
 			"-S", "../llvm-project-23.1.6.src/runtimes",
 			"-DCMAKE_INSTALL_PREFIX=/",
 			"-DLIBCXX_INCLUDE_BENCHMARKS=Off",
+			"-DLLVM_INCLUDE_TESTS=Off",
 			"-DLLVM_ENABLE_RUNTIMES=libcxx",
 			"-DLIBCXX_INSTALL_LIBRARY=Off"
 		]
