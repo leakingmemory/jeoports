@@ -18,7 +18,7 @@
 			"-DLIBCXX_INCLUDE_BENCHMARKS=Off",
 			"-DLLVM_USE_LINKER=lld",
 			"-DCMAKE_BUILD_TYPE=Release",
-			"-DLLVM_TARGETS_TO_BUILD=X86",
+			"-DLLVM_TARGETS_TO_BUILD=host",
 			"-DBUILD_SHARED_LIBS=On"
 		]
 	},
@@ -31,7 +31,7 @@
                         	"-DLIBCXX_INCLUDE_BENCHMARKS=Off",
                         	"-DLLVM_USE_LINKER=lld",
                         	"-DCMAKE_BUILD_TYPE=Release",
-                        	"-DLLVM_TARGETS_TO_BUILD=X86",
+                        	"-DLLVM_TARGETS_TO_BUILD=host",
 				"-DLLVM_ENABLE_BINDINGS=OFF",
 				"-DLLVM_ENABLE_LIBXML2=OFF",
 				"-DLLVM_ENABLE_LTO=OFF",

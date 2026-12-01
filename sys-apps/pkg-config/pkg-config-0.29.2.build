@@ -9,7 +9,7 @@
 	"builddir": "pkg-config-0.29.2",
 	"nosysroot": {
 		"env": {
-			"GLIB_CFLAGS": " -I/usr/include/glib-2.0 -I/usr/lib64/glib-2.0/include ",
+			"GLIB_CFLAGS": " -I/usr/include/glib-2.0 -I/usr/lib64/glib-2.0/include -I/usr/lib/glib-2.0/include ",
 			"GLIB_LIBS": " -lglib-2.0 "
 		}
 	},

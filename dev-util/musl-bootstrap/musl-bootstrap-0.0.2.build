@@ -5,7 +5,7 @@
 	"libcppHeaderBuild": "sys-libs/llvm-libcpp-glibc/23.1.6",
 	"libcpp": "sys-libs/llvm-libcpp/23.1.6",
 	"static": [
-		"dev-util/musl-root/0.0.1",
+		"dev-util/musl-root/0.0.2",
 		"sys-libs/linux-headers/0.0.4",
 		"app-shells/bash/5.3",
 		"sys-libs/nlohmann-json/3.12.0"
@@ -36,7 +36,7 @@
 		"dev-util/llvm+clang/23.1.6"
 	],
 	"rebuild": [
-		{"name": "dev-util/musl-root/0.0.1", "reinstall": false},
+		{"name": "dev-util/musl-root/0.0.2", "reinstall": false},
 		"sys-libs/musl/1.2.6",
 		"dev-util/python/3.11.4",
 		"sys-libs/llvm-libcpp/23.1.6",
@@ -88,7 +88,7 @@
 		"app-shells/bash/5.3"
 	],
 	"installBootstrap": [
-		{"name": "dev-util/musl-root/0.0.1", "register": false},
+		{"name": "dev-util/musl-root/0.0.2", "register": false},
 		"sys-libs/musl/1.2.6",
 		"sys-libs/llvm-libcpp/23.1.6",
 		"sys-libs/libicu/79.1",

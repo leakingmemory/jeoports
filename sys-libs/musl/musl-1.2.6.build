@@ -9,7 +9,7 @@
 	"builddir": "musl-1.2.6",
 	"prefix": "/",
 	"nobootstrap": {
-		"ldflags": " /usr/lib/clang/23/lib/x86_64-unknown-linux-gnu/libclang_rt.builtins.a "
+		"ldflags": " /usr/lib/clang/23/lib/{ARCH}-unknown-linux-gnu/libclang_rt.builtins.a "
 	},
 	"configure": {
 		"parameters": [
