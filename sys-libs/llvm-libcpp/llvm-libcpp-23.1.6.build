@@ -30,7 +30,7 @@
 		"clang-only-platform-remove-atomic-23.patch"
 	],
 	"sysroot": {
-		"ldflags": "-nostartfiles -nolibc --rtlib=compiler-rt --unwindlib=none",
+		"ldflags": "-nostartfiles -nolibc --rtlib=compiler-rt --unwindlib=none --stdlib=libc++",
 		"configure": {
 			"parameters": [
 				"-DLIBUNWIND_ADDITIONAL_LIBRARIES=c",
