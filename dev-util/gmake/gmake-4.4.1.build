@@ -7,6 +7,7 @@
 		}
 	},
 	"builddir": "make-4.4.1",
+	"cflags": " -std=gnu17 ",
 	"rdep": [
 		"sys-libs/musl"
 	]
